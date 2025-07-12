@@ -16,12 +16,12 @@ Además, el sistema cuenta con un conjunto de 5 LEDs. Estos son controlados por 
 digitales del sistema. Esto sirven de indicadores para las diferentes rutinas implementadas en 
 este sistema. Cada uno de los LEDs funciona con 120 Volts RMS y requieren 1 Watt de potencia.
 
-<img src="img/contactores-proteccion.jpg" width="800">
+<img src="img/semaforo-indicadores.jpg" width="80">
 
 Por otra parte el sistema posee dos contactores. Estos permiten el flujo de corriente AC a los 
 indicadores anteriormente mencionados. Cada uno de ellos funciona con 110 Volts a 60 Hz.
 
-<img src="img/semaforo-indicadores.jpg" width="400">
+<img src="img/contactores-proteccion.jpg" width="800">
 
 ## Alimentación del sistema
 
