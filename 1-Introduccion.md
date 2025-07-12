@@ -25,7 +25,7 @@ tensión regulada de 120 Volts RMS.
 y un par de conductores calibre 14. Esta clavija debe ir conectada a un toma-corriente que 
 brinde tensión regulada 120 Volts RMS. 
 
-[[img/fuente-AC.jpg]]
+<img src="img/fuente-ac.jpg" width="100">
 
 ## Entradas del sistema
 El sistema cuenta con dos entradas lógicas y dos entradas de alimentación. Las entradas de 
