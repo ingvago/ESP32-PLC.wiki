@@ -1,5 +1,28 @@
 # Descripción del sistema 
 
+Presenta tres categorías: entradas, unidad de procesamiento y salidas.
++ Entradas: hay tres tipos de entradas: 8 digitales, una analógica y dos entradas de alimentación. 
+Las entradas digitales son enviadas a la unidad de procesamiento empleando opto-acopladores; con 
+la finalidad de reducir ruido. Las entradas de alimentación tiene referencias eléctricas diferentes, 
+esto con el fin de reducir ruido.
++ Unidad de procesamiento: compuesto por un SoC de Expressif llamado ESP32. Este procesa entradas 
+digitales y envía salidas digitales. También tiene la capacidad de procesar señales analógicas.
++ Salidas: 8 digitales y una analógica. Las señales digitales son empleadas para conmutar el estado 
+de un relé asociado.
+
+<img src="img/tarjeta-sistema.jpg" width="800">
+
+Además, el sistema cuenta con un conjunto de 5 LEDs. Estos son controlados por 5 de las salidas 
+digitales del sistema. Esto sirven de indicadores para las diferentes rutinas implementadas en 
+este sistema. Cada uno de los LEDs funciona con 120 Volts RMS y requieren 1 Watt de potencia.
+
+<img src="img/contactores-protecciones.jpg" width="800">
+
+Por otra parte el sistema posee dos contactores. Estos permiten el flujo de corriente AC a los 
+indicadores anteriormente mencionados. Cada uno de ellos funciona con 110 Volts a 60 Hz.
+
+<img src="img/semaforo-indicadores.jpg" width="800">
+
 ## Alimentación del sistema
 
 ### Fuentes DC
@@ -25,7 +48,7 @@ tensión regulada de 120 Volts RMS.
 y un par de conductores calibre 14. Esta clavija debe ir conectada a un toma-corriente que 
 brinde tensión regulada 120 Volts RMS. 
 
-<img src="img/fuente-AC.jpg" width="500">
+<img src="img/fuente-AC.jpg" width="800">
 
 ## Entradas del sistema
 El sistema cuenta con dos entradas lógicas y dos entradas de alimentación. Las entradas de 
@@ -40,6 +63,8 @@ implementado dos. Dichas entradas son moduladas a través de un botón (uno por 
 cual es un contacto normalmente abierto. El sistema procesa las entradas digitales empleando 
 una resistencia *pull up*. Esto implica que la lógica del sistema esta verificando o *buscando* 
 ceros lógicos.
+
+<img src="img/control.jpg" width="800">
 
 ### Entrada analógica
 Este sistema cuenta por diseño una entrada analógica. Sin embargo, no ha sido implementada aun.
