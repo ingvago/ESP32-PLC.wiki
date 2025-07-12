@@ -1,5 +1,3 @@
-# ESP32 - PLC
-
 # Descripción del sistema 
 
 ## Alimentación del sistema
