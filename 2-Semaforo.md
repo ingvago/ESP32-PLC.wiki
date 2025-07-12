@@ -40,7 +40,7 @@ parada de emergencia y otra para la solicitud de vía
 libre para peatones. La primera esta asociada con el 
 botón verde (entrada digital no. 7), mientras la 
 segunda esta asociada al botón rojo (entrada digital 
-no. 1). Estas interrupciones emplean tres funciones 
+no. 0). Estas interrupciones emplean tres funciones 
 para cumplir sus tareas:
 
 + `peaton()`: determina la solicitud de un peatón para 
