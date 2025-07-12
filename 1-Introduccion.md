@@ -11,6 +11,9 @@ establecer los valores lógicos de las entradas digitales.
 * Fuente DC No.2: alimenta una etapa de regulación de tensión con salida de 5 Volts. La cual a 
 su vez provee potencia al SoC ESP32.
 
+/centering
+this is a test
+
 ### Fuentes AC
 El sistema cuenta con dos entradas de alimentación empleando corriente alterna. Dicha fuentes son 
 denominadas *Fuente AC No. 1* y *Fuente Alterna No.2*.
@@ -38,10 +41,18 @@ una resistencia *pull up*. Esto implica que la lógica del sistema esta verifica
 ceros lógicos.
 
 ### Entrada analógica
-Este sistema cuenta por diseño una salida analógica. Sin embargo, no ha sido implementada aun. Esto 
-se debe a la necesidad de un DAC (Digital Analog Converter), el cual no se ha adquirido todavía.
+Este sistema cuenta por diseño una entrada analógica. Sin embargo, no ha sido implementada aun.
 
-## Salidas digitales 
+## Salidas del sistema
+Este sistema cuenta con 7 salidas digitales, las cuales son empleadas para conmutar un relé; el cual 
+esta asociado por cada salida. Esta salidas se pueden organizar como:
+* Indicadores [0-4]: estas salidas conmutan el estado de un grupo de 5 LEDs, los cuales funcionan como 
+indicadores o señales para las diferentes rutinas implementadas sobre el sistema.
+* Seguridad [5-6]: estas salidas conmutan el estado de los contactores presentes en el sistema. Estos 
+permiten e interrumpen la alimentación de los indicadores anteriormente nombrados.
+
+Cabe resaltar que, por diseño, el sistema tiene 8 salidas digitales. Sin embargo, solo se han 
+implementado 7 de ellas.
 
 ### Salida analógica
-
+Este sistema cuenta por diseño una salida analógica. Sin embargo, no ha sido implementada aun.
