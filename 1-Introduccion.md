@@ -11,9 +11,7 @@ establecer los valores lógicos de las entradas digitales.
 * Fuente DC No.2: alimenta una etapa de regulación de tensión con salida de 5 Volts. La cual a 
 su vez provee potencia al SoC ESP32.
 
-<p aling="center">
-    <img src="img/fuentes-DC.jpg" width="500">
-</p>
+<img src="img/fuentes-DC.jpg" width="800">
 
 ### Fuentes AC
 El sistema cuenta con dos entradas de alimentación empleando corriente alterna. Dicha fuentes son 
@@ -27,9 +25,7 @@ tensión regulada de 120 Volts RMS.
 y un par de conductores calibre 14. Esta clavija debe ir conectada a un toma-corriente que 
 brinde tensión regulada 120 Volts RMS. 
 
-<p aling="center">
-    <img src="img/fuente-AC.jpg" width="300">
-</p>
+<img src="img/fuente-AC.jpg" width="500">
 
 ## Entradas del sistema
 El sistema cuenta con dos entradas lógicas y dos entradas de alimentación. Las entradas de 
