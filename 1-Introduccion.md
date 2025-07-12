@@ -10,18 +10,18 @@ digitales y envía salidas digitales. También tiene la capacidad de procesar se
 + Salidas: 8 digitales y una analógica. Las señales digitales son empleadas para conmutar el estado 
 de un relé asociado.
 
-<img src="img/tarjeta-sistema.jpg" width="800">
+<img src="img/tarjeta-sistema.jpg" width="400">
 
 Además, el sistema cuenta con un conjunto de 5 LEDs. Estos son controlados por 5 de las salidas 
 digitales del sistema. Esto sirven de indicadores para las diferentes rutinas implementadas en 
 este sistema. Cada uno de los LEDs funciona con 120 Volts RMS y requieren 1 Watt de potencia.
 
-<img src="img/semaforo-indicadores.jpg" width="80">
+<img src="img/semaforo-indicadores.jpg" width="100">
 
 Por otra parte el sistema posee dos contactores. Estos permiten el flujo de corriente AC a los 
 indicadores anteriormente mencionados. Cada uno de ellos funciona con 110 Volts a 60 Hz.
 
-<img src="img/contactores-proteccion.jpg" width="800">
+<img src="img/contactores-proteccion.jpg" width="400">
 
 ## Alimentación del sistema
 
