@@ -12,7 +12,7 @@ establecer los valores lógicos de las entradas digitales.
 su vez provee potencia al SoC ESP32.
 
 <p aling="center">
-<img src="img/fuentes-DC.jpg" width="500">
+    <img src="img/fuentes-DC.jpg" width="500">
 </p>
 
 ### Fuentes AC
@@ -28,7 +28,7 @@ y un par de conductores calibre 14. Esta clavija debe ir conectada a un toma-cor
 brinde tensión regulada 120 Volts RMS. 
 
 <p aling="center">
-<img src="img/fuente-AC.jpg" width="300">
+    <img src="img/fuente-AC.jpg" width="300">
 </p>
 
 ## Entradas del sistema
