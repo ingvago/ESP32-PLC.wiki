@@ -50,3 +50,5 @@ todos los ciclos y quedar atrapado en un bucle hasta
 nueva orden. Todas las salidas son ceros lógicos.
 + `siga()`: determina el fin de la parada de emergencia. 
 Se reinicia el ciclo principal.
+
+## [Ver una desmostración](https://youtube.com/shorts/jbv3Lwuf5VY)

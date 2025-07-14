@@ -52,3 +52,5 @@ cambiar la conexión o para romper el ciclo de parada.
 + `parada()`: determina una solicitud de parada. Se 
 rompen todos los ciclos y se inicia un bucle con 
 las salidas en ceros.
+
+## [Ver una demostración](https://www.youtube.com/shorts/ghtQTj0g0_4)
