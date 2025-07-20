@@ -52,3 +52,38 @@ nueva orden. Todas las salidas son ceros lógicos.
 Se reinicia el ciclo principal.
 
 ## [Ver una desmostración](https://youtube.com/shorts/jbv3Lwuf5VY)
+
+# Desarrollo en OpenPLC
+
+Se emplea el LADDER para desarrollar una rutina similar 
+al semáforo expuesto anteriormente. Primero es establece 
+una table de verdad. Esta esta en función de varios 
+temporizadores. Esta tabla de verdad cambia el estado del 
+semáforo cada vez que un temporizador se enciende. Para 
+completar la secuencia inicial se deben encender 3 
+temporizadores.
+
+<img src="img/semaforo-v3-1.jpg" width="500">
+
+Para establecer un orden de parada, se introduce un contacto 
+normalmente cerrado. Este esta en función de un botón, el 
+cual actúa como entrada. Para sostener la orden proveniente 
+del botón se emplea un enclavamiento.
+
+<img src="img/semaforo-v3-2.jpg" width="500">
+
+Con un enclavamiento similar, se determina la orden para cambiar 
+el semáforo, de sus estado de vía libre para vehículos a su estado 
+de vía libre peatones. Al recibir la orden de cambio se emplea un 
+temporizador auxiliar con un tiempo menor al establecido en el 
+ciclo principal; orden de magnitud menor. Este temporizador 
+remplaza al temporizador responsable de conmutar el estado 
+del semáforo. Al contar con un tiempo de espera menor que todos los 
+otros, da la percepción que el sistema actúa al momento de 
+presionar el botón.
+
+<img src="img/semaforo-v3-3.jpg" width="500">
+
+El semáforo continua su trabajo en forma de ciclo infinito empleando 
+un temporizador adicional, el cual se encarga de reiniciar todos los 
+temporizadores incluido él mismo.

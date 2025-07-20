@@ -40,3 +40,14 @@ actua.
 empieza.
 
 ## [Ver una demostración](https://youtube.com/shorts/ZFOjKiI9lhg)
+
+# Desarrollo en OpenPLC
+
+Esta rutina no es posible realizar empleando LADDER u 
+otro estándar de programación en PLC. Esto se debe la 
+inexistencia de funciones aleatorias o pseudo-aleatorias. 
+Particularmente una función que retorne un valor aleatorio 
+empleando un intervalo definido de posibles valores. Una 
+alternativa puede ser el uso de entradas analógicas. Sin 
+embargo, el sistema en su estado actual no ha implementado 
+entradas digitales.
