@@ -57,7 +57,7 @@ Se reinicia el ciclo principal.
 
 Se emplea el LADDER para desarrollar una rutina similar 
 al semáforo expuesto anteriormente. Primero es establece 
-una table de verdad. Esta esta en función de varios 
+una tabla de verdad. Esta es función de varios 
 temporizadores. Esta tabla de verdad cambia el estado del 
 semáforo cada vez que un temporizador se enciende. Para 
 completar la secuencia inicial se deben encender 3 
