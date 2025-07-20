@@ -16,7 +16,7 @@ encendida, se encendía la luz verde para vehículos. La luz verde para peatones
 por corregir el programa se intercambio las etiquetas entre ambas luces verde. El resultado fue que ninguna 
 luz verde encendió. Es decir, el sistema empeoro.
 
-<img src="img/semaforov2-1.png" width="500">
+<img src="img/semaforo-v2-1.png" width="500">
 
 Con el fin de verificar la lógica LADDER se empleo la simulación provista por *OpenPLC*. Los resultado 
 demuestran que no hay errores lógicos. Esto se puede verificar con los archivos presentes en este 
