@@ -62,7 +62,7 @@ Arduino. Para ello se establece un sistema en base a temporizadores.
 Estos determinaran cuando se deben conmutar las salidas de forma tal 
 que se cambie de conexión  estrella a delta y viceversa.
 
-<img src="img/conexiones.jpg" width="500">
+<img src="img/conexiones.png" width="500">
 
 El sistema cuenta con dos temporizadores principales y dos auxiliares. 
 Los temporizadores principales determinar la operación normal del sistema. 
@@ -73,18 +73,18 @@ lógica combinacional en base de contactos normalmente abiertos y
 cerrados. Estos determinar en que momento se debe accionar el 
 respectivo temporizador.
 
-<img src="img/conexiones-4.jpg" width="500">
+<img src="img/conexiones-4.png" width="500">
 
 Los temporizadores auxiliares cuentan con tiempos cortos. De esta 
 forma, el sistema puede cambiar con respecto a la orden del 
 usuario rápidamente.
 
-<img src="img/conexiones-5.jpg" width="500">
+<img src="img/conexiones-5.png" width="500">
 
 La orden de cambio y parada son establecidas por dos botones, los 
 cuales actúan como entrada del sistema. Para sostener la entrada 
 se emplean dos enclavamientos diferentes.
 
-<img src="img/conexiones-2.jpg" width="500">
+<img src="img/conexiones-2.png" width="500">
 
-<img src="img/conexiones-3.jpg" width="500">
+<img src="img/conexiones-3.png" width="500">
